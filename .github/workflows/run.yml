@@ -5,8 +5,8 @@ on:
       - main
   watch:
     types: started
-  schedule:
-    - cron: 35 8,10 * * *
+  #schedule:
+   # - cron: 35 8,10 * * *
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
